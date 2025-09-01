@@ -1,0 +1,80 @@
+@use 'reset';
+@use 'variables' as *;
+
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    background: #ffffff;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+.swiper {
+    width: 100%;
+    height: 100vh;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+// 共用區
+
+section {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.title {
+    margin: $space-title;
+
+    h2 {
+        position: relative;
+        display: flex;
+        align-items: center;
+        font-size: $f-s-xl;
+        border-left: solid 5px $Charcoal;
+        padding-left: $space-sm;
+
+        span {
+            font-size: $f-s-sm;
+            padding-left: $space-xs;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            height: 3px;
+            background-color: $Charcoal;
+            width: calc(100% - 10rem);
+        }
+    }
+
+}
+
+.list-box{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
