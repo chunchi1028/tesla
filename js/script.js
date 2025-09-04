@@ -8,3 +8,6 @@
         prevEl: ".swiper-button-prev",
       },
     });
+
+    // jquery ui tabs
+  

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>{ProductName}-女裝</title>
+    <!-- jQuery UI CSS CDN -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="./css/style.min.css">
+</head>
+
+<body>
+    <header class="navbar">NavBar</header>
+    <main>
+        <section>
+            <header class="title">
+                <h2>ZT系列 軟質 T恤-中灰色</h2>
+            </header>
+            <div class="details-box">
+                <!-- 頁籤相簿 -->
+                <div id="album">
+                    <div id="tabs-1">
+                        <img src="./images/details/detail-1.jpg" alt="">
+                    </div>
+                    <div id="tabs-2">
+                        <img src="./images/details/detail-2.jpg" alt="">
+                    </div>
+                    <div id="tabs-3">
+                        <img src="./images/details/detail-3.jpg" alt="">
+                    </div>
+                    <div id="tabs-4">
+                        <img src="./images/details/detail-4.jpg" alt="">
+                    </div>
+                    <div id="tabs-5">
+                        <img src="./images/details/detail-5.jpg" alt="">
+                    </div>
+                    <ul>
+                        <li><a href="#tabs-1"> <img src="./images/details/detail-1.jpg" alt=""></a></li>
+                        <li><a href="#tabs-2"> <img src="./images/details/detail-2.jpg" alt=""></a></li>
+                        <li><a href="#tabs-3"> <img src="./images/details/detail-3.jpg" alt=""></a></li>
+                        <li><a href="#tabs-4"> <img src="./images/details/detail-4.jpg" alt=""></a></li>
+                        <li><a href="#tabs-5"> <img src="./images/details/detail-5.jpg" alt=""></a></li>
+                    </ul>
+                </div>
+
+                <!-- 詳細規格 -->
+                <div class="details"></div>
+            </div>
+            <!-- html編輯器 -->
+            <div class="content"></div>
+        </section>
+    </main>
+    <footer>copyright &copy; 2025特斯拉 Tesla</footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    <script>
+        $(function () {
+            $("#album").tabs();
+        });
+    </script>
+</body>
+
+</html>
