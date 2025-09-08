@@ -8,6 +8,8 @@
     <title>{ProductName}-女裝</title>
     <!-- jQuery UI CSS CDN -->
     <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <!-- lightbox css -->
+    <link rel="stylesheet" href="./css/lightbox.min.css">
     <link rel="stylesheet" href="./css/style.min.css">
 </head>
 
@@ -21,29 +23,45 @@
             <div class="details-box">
                 <!-- 頁籤相簿 -->
                 <div id="album">
-                    <div id="tabs-1">
-                        <img src="./images/details/detail-1.jpg" alt="">
+                    <!-- 頁籤內容區 -->
+                    <div class="tabs-content">
+                        <div id="tabs-1">
+                            <a href="./images/details/detail-1.jpg " title="點圖放大的大圖" data-lightbox="photo">
+                                <img
+                                    src="./images/details/detail-1.jpg" alt="頁面上圖片(較小的圖)">
+                                </a>
+                        </div>
+                        <div id="tabs-2">
+                            <a href="./images/details/detail-2.jpg " title="點圖放大的大圖" data-lightbox="photo">
+                                <img src="./images/details/detail-2.jpg" alt="">
+                            </a>
+                        </div>
+                        <div id="tabs-3">
+                            <a href="./images/details/detail-3.jpg " title="點圖放大的大圖" data-lightbox="photo">
+                                <img src="./images/details/detail-3.jpg" alt="">
+                            </a>
+                        </div>
+                        <div id="tabs-4">
+                            <a href="./images/details/detail-4.jpg " title="點圖放大的大圖" data-lightbox="photo">
+                                <img src="./images/details/detail-4.jpg" alt="">
+                            </a>
+                        </div>
+                        <div id="tabs-5">
+                            <a href="./images/details/detail-5.jpg " title="點圖放大的大圖" data-lightbox="photo">
+                                <img src="./images/details/detail-5.jpg" alt="">
+                            </a>
+                        </div>
+                        <!-- 頁籤按鈕區 -->
+                        <ul>
+                            <li><a href="#tabs-1"> <img src="./images/details/detail-1.jpg" alt=""></a></li>
+                            <li><a href="#tabs-2"> <img src="./images/details/detail-2.jpg" alt=""></a></li>
+                            <li><a href="#tabs-3"> <img src="./images/details/detail-3.jpg" alt=""></a></li>
+                            <li><a href="#tabs-4"> <img src="./images/details/detail-4.jpg" alt=""></a></li>
+                            <li><a href="#tabs-5"> <img src="./images/details/detail-5.jpg" alt=""></a></li>
+                        </ul>
                     </div>
-                    <div id="tabs-2">
-                        <img src="./images/details/detail-2.jpg" alt="">
-                    </div>
-                    <div id="tabs-3">
-                        <img src="./images/details/detail-3.jpg" alt="">
-                    </div>
-                    <div id="tabs-4">
-                        <img src="./images/details/detail-4.jpg" alt="">
-                    </div>
-                    <div id="tabs-5">
-                        <img src="./images/details/detail-5.jpg" alt="">
-                    </div>
-                    <ul>
-                        <li><a href="#tabs-1"> <img src="./images/details/detail-1.jpg" alt=""></a></li>
-                        <li><a href="#tabs-2"> <img src="./images/details/detail-2.jpg" alt=""></a></li>
-                        <li><a href="#tabs-3"> <img src="./images/details/detail-3.jpg" alt=""></a></li>
-                        <li><a href="#tabs-4"> <img src="./images/details/detail-4.jpg" alt=""></a></li>
-                        <li><a href="#tabs-5"> <img src="./images/details/detail-5.jpg" alt=""></a></li>
-                    </ul>
                 </div>
+
 
                 <!-- 詳細規格 -->
                 <div class="details"></div>
@@ -53,8 +71,10 @@
         </section>
     </main>
     <footer>copyright &copy; 2025特斯拉 Tesla</footer>
+    <!-- jquery原生碼 -->
     <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
     <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    <script src="./js/lightbox.min.js"></script>
     <script>
         $(function () {
             $("#album").tabs();
