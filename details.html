@@ -11,6 +11,8 @@
     <!-- lightbox css -->
     <link rel="stylesheet" href="./css/lightbox.min.css">
     <link rel="stylesheet" href="./css/style.min.css">
+    <!-- tailwind css -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
 <body>
@@ -20,16 +22,15 @@
             <header class="title">
                 <h2>ZT系列 軟質 T恤-中灰色</h2>
             </header>
-            <div class="details-box">
+            <div class="details-box w-4/5 mx-auto">
                 <!-- 頁籤相簿 -->
                 <div id="album">
                     <!-- 頁籤內容區 -->
                     <div class="tabs-content">
                         <div id="tabs-1">
                             <a href="./images/details/detail-1.jpg " title="點圖放大的大圖" data-lightbox="photo">
-                                <img
-                                    src="./images/details/detail-1.jpg" alt="頁面上圖片(較小的圖)">
-                                </a>
+                                <img src="./images/details/detail-1.jpg" alt="頁面上圖片(較小的圖)">
+                            </a>
                         </div>
                         <div id="tabs-2">
                             <a href="./images/details/detail-2.jpg " title="點圖放大的大圖" data-lightbox="photo">
@@ -64,10 +65,70 @@
 
 
                 <!-- 詳細規格 -->
-                <div class="details"></div>
+                <div class="details">
+                    <h1 class="text-2xl font-bold mb-6">
+                        <data value="3039-468-809"></data>軟質T恤
+                    </h1>
+                    <div class="price">
+                        <del class="mr-2">NT$ 990</del>
+                        <mark class="text-xl font-medium">
+                            -50% &nbsp;NT$ 495
+                        </mark>
+                    </div>
+
+                    <h3 class="text-sm font-bold mt-4 mb-3">選擇顏色:</h3>
+                    <div class="color-box">
+                        <button class="color1 w-7 h-7" type="button"></button>
+                        <button class="color2 w-7 h-7" type="button"></button>
+                        <button class="color3 w-7 h-7" type="button"></button>
+                    </div>
+
+                    <h3 class="text-sm font-bold mt-4 mb-3">選擇尺寸</h3>
+                    <button type="button" class="w-9 h-8 border-2 border-solid hover:border-green-500  ">S</button>
+                    <button type="button" class="w-9 h-8 border-2 border-solid hover:border-green-500  ">M</button>
+                    <button type="button" class="w-9 h-8 border-2 border-solid hover:border-green-500  ">L</button>
+                    <button type="button" class="w-9 h-8 border-2 border-solid hover:border-green-500  ">XL</button>
+
+                    <details>
+                        <summary class="text-sm font-bold mt-4  mb-3">材質</summary>
+                        <!-- pre裡面的空格會顯示出來 -->
+                        <pre>
+45% 亞克力纖維
+33% 聚酯纖維
+22% 聚醯胺纖維
+                        </pre>
+                    </details>
+
+
+                    <!-- 常用結構 -->
+                    <!-- <h3>材質</h3>
+                    <p>
+                    45% 亞克力纖維
+                    33% 聚酯纖維
+                    22% 聚醯胺纖維
+                    </p> -->
+
+                    <P>
+                        圓領上衣；落肩袖。<br />
+                        模特兒身高：174 cm | 尺碼：XS
+                    </P>
+
+                </div>
             </div>
             <!-- html編輯器 -->
-            <div class="content"></div>
+            <div class="content  w-4/5 mx-auto">
+<h2 class="mt-6 text-lg font-bold">產品細節</h2>
+<img src="./images/details/detail-1.jpg" alt="">
+<img src="./images/details/detail-2.jpg" alt="">
+<img src="./images/details/detail-3.jpg" alt="">
+<img src="./images/details/detail-4.jpg" alt="">
+<img src="./images/details/detail-5.jpg" alt="">
+<img src="./images/details/e1.jpg" alt="">
+<img src="./images/details/e2.jpg" alt="">
+<img src="./images/details/e3.jpg" alt="">
+<img src="./images/details/product-size1.jpg" alt="">
+<img src="./images/details/product-size2.jpg" alt="">
+            </div>
         </section>
     </main>
     <footer>copyright &copy; 2025特斯拉 Tesla</footer>
@@ -76,9 +137,18 @@
     <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
     <script src="./js/lightbox.min.js"></script>
     <script>
+        //jquery ui tabs
         $(function () {
             $("#album").tabs();
         });
+
+        // lightbox
+        lightbox.option({
+            'wrapAround': true,
+            'showImageNumberLabel': false
+        })
+
+
     </script>
 </body>
 

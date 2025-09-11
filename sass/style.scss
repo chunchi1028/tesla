@@ -199,6 +199,21 @@ section {
     display: grid;
     gap: 30px;
     grid-template-columns: 5fr 4fr;
+    mark{
+      background-color: #23f444;
+    }
+
+    .color1{
+        background-color: #777771 ;
+    }
+
+    .color2{
+        background-color:  #fcf6e3 ;
+    }
+
+     .color3{
+        background-color:   #9d6b50;
+    }
 
     // div{
     //     background-color: #444;
@@ -230,6 +245,7 @@ justify-content: space-between;
     img{
         object-fit: contain;
         height: 100%;
+        max-width: 70vh;
     }
 }
 .ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active, a.ui-button:active, .ui-button:active, .ui-button.ui-state-active:hover{

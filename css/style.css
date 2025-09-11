@@ -297,6 +297,18 @@ section {
   gap: 30px;
   grid-template-columns: 5fr 4fr;
 }
+.details-box mark {
+  background-color: #23f444;
+}
+.details-box .color1 {
+  background-color: #777771;
+}
+.details-box .color2 {
+  background-color: #fcf6e3;
+}
+.details-box .color3 {
+  background-color: #9d6b50;
+}
 
 .ui-tabs .ui-tabs-nav {
   display: flex;
@@ -320,6 +332,7 @@ section {
 .ui-tabs .ui-tabs-nav .ui-tabs-anchor img {
   object-fit: contain;
   height: 100%;
+  max-width: 70vh;
 }
 
 .ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active, a.ui-button:active, .ui-button:active, .ui-button.ui-state-active:hover {
